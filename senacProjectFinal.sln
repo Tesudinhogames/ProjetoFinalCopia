@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "senacProjectFinal", "senacProjectFinal\senacProjectFinal.csproj", "{67EEC6C7-388B-454B-9974-68C5A4DE1239}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67EEC6C7-388B-454B-9974-68C5A4DE1239}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67EEC6C7-388B-454B-9974-68C5A4DE1239}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67EEC6C7-388B-454B-9974-68C5A4DE1239}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67EEC6C7-388B-454B-9974-68C5A4DE1239}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1CD220C-843F-49ED-AAEC-DD780CE10A8C}
+	EndGlobalSection
+EndGlobal
